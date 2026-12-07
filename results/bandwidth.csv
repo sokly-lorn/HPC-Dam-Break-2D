@@ -1,0 +1,4 @@
+threads,n_elements,array_mb,copy_gb_s,triad_gb_s,checksum,core_type
+1,16777216,128,14.0534,14.5804,5830,physical
+2,16777216,128,16.0758,15.0631,5830,physical
+4,16777216,128,13.6999,15.1339,5830,smt

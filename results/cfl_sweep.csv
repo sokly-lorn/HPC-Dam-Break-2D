@@ -1,0 +1,23 @@
+case,cfl,stable,steps,final_time,min_h,exit_code,error
+quasi_1d,0.3,True,67,0.5,0.100000000000006,0,
+quasi_1d,0.4,True,50,0.5,0.1,0,
+quasi_1d,0.5,True,40,0.5,0.1,0,
+quasi_1d,0.6,True,34,0.5,0.1,0,
+quasi_1d,0.7,True,29,0.5,0.1,0,
+quasi_1d,0.8,True,26,0.5,0.1,0,
+quasi_1d,0.9,True,23,0.5,0.1,0,
+quasi_1d,1.0,True,21,0.5,0.1,0,
+quasi_1d,1.1,True,20,0.5,0.1,0,
+quasi_1d,1.2,False,10,0.262162493045025,-0.0483691657817932,2,"ERROR: Unstable at step 10: min(h)=-0.0483692 at cell (36, 0)"
+quasi_1d,1.3,False,18,0.356869263860929,-0.0694268147874114,2,"ERROR: Unstable at step 18: min(h)=-0.0694268 at cell (38, 0)"
+radial_2d,0.3,True,61,0.5,0.1,0,
+radial_2d,0.4,True,46,0.5,0.1,0,
+radial_2d,0.5,True,37,0.5,0.1,0,
+radial_2d,0.6,True,31,0.5,0.1,0,
+radial_2d,0.7,False,21,0.294750556355066,-0.0310833532026559,2,"ERROR: Unstable at step 21: min(h)=-0.0310834 at cell (20, 20)"
+radial_2d,0.8,False,2,0.0462022109512742,-0.0182734823337974,2,"ERROR: Unstable at step 2: min(h)=-0.0182735 at cell (22, 22)"
+radial_2d,0.9,False,2,0.0466018117091734,-0.156708519397548,2,"ERROR: Unstable at step 2: min(h)=-0.156709 at cell (22, 22)"
+radial_2d,1.0,False,2,0.0433660729490045,-0.213571687218133,2,"ERROR: Unstable at step 2: min(h)=-0.213572 at cell (22, 22)"
+radial_2d,1.1,False,2,0.0364055778978689,-0.138602913382549,2,"ERROR: Unstable at step 2: min(h)=-0.138603 at cell (22, 22)"
+radial_2d,1.2,False,1,0.038313051408846,-0.0799999999999998,2,"ERROR: Unstable at step 1: min(h)=-0.08 at cell (27, 20)"
+radial_2d,1.3,False,1,0.0415058056929166,-0.17,2,"ERROR: Unstable at step 1: min(h)=-0.17 at cell (27, 20)"

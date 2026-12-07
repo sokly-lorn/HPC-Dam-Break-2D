@@ -1,0 +1,14 @@
+{
+  "cfl": 0.7,
+  "output_dir": "output/stage8_cfl_blowup",
+  "row": {
+    "case": "radial_2d",
+    "cfl": 0.7,
+    "stable": false,
+    "steps": 21,
+    "final_time": 0.294750556355066,
+    "min_h": -0.0310833532026559,
+    "exit_code": 2,
+    "error": "ERROR: Unstable at step 21: min(h)=-0.0310834 at cell (20, 20)"
+  }
+}

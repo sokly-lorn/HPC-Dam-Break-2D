@@ -1,0 +1,21 @@
+# Build artifacts
+/build/
+
+# Simulation outputs and generated figures
+/output/
+/figures/
+
+# Python virtual environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# OS / editor noise
+.DS_Store
+.vscode/
+.idea/
+
+# Course reference PDFs & personal notes (not part of repo deliverable)
+Lecture/
+docs/
+PERSONAL_README.md
